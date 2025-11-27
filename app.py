@@ -32,7 +32,7 @@ app.add_middleware(
 model_general = YOLO("yolov8n.pt")
 
 # Model 2: High accuracy drone model
-model_drone = YOLO("best (1).pt")   
+model_drone = YOLO("best.pt")   
 
 
 # ---------------------------
