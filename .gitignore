@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pt
+*.pyd
+*.dll
+*.onnx
+*.mp4
+*.zip
+*.tflite
+*.log
+runs/
+data/
